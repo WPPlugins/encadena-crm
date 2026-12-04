@@ -1,0 +1,1687 @@
+# Copyright (C) 2026 fwp
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Encadena CRM 0.7.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crm-org\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-16T19:05:39+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: encadena-crm\n"
+
+#. Plugin Name of the plugin
+#: encadena-crm.php
+msgid "Encadena CRM"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: encadena-crm.php
+msgid "https://farowp.com/encadena-crm"
+msgstr ""
+
+#. Description of the plugin
+#: encadena-crm.php
+msgid "CRM for WordPress: contacts, sales pipeline, tasks and quotes with PDF and client acceptance by link. Your data stays on your site."
+msgstr ""
+
+#. Author of the plugin
+#: encadena-crm.php
+msgid "fwp"
+msgstr ""
+
+#. Author URI of the plugin
+#: encadena-crm.php
+msgid "https://farowp.com/"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:41
+#: includes/class-encadena-crm-admin.php:194
+msgid "Overview"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:42
+#: includes/class-encadena-crm-inicio.php:157
+msgid "Getting started"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:45
+#: includes/class-encadena-crm-admin.php:201
+#: includes/class-encadena-crm-contactos.php:57
+#: includes/class-encadena-crm-csv.php:290
+#: includes/class-encadena-crm-csv.php:294
+#: includes/class-encadena-crm-modulos.php:25
+msgid "Contacts"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:48
+#: includes/class-encadena-crm-embudo.php:62
+#: includes/class-encadena-crm-modulos.php:32
+msgid "Pipeline"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:51
+#: includes/class-encadena-crm-csv.php:292
+#: includes/class-encadena-crm-modulos.php:39
+#: includes/class-encadena-crm-tareas.php:58
+msgid "Tasks"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:54
+#: includes/class-encadena-crm-modulos.php:46
+#: includes/class-encadena-crm-presupuestos.php:669
+msgid "Quotes"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:57
+#: includes/class-encadena-crm-papelera.php:242
+msgid "Trash"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:59
+#: includes/class-encadena-crm-admin.php:298
+msgid "Settings"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:138
+msgid "Saved."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:139
+msgid "Done."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:140
+msgid "Could not save: required fields are missing."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:141
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:142
+msgid "Deleted."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:143
+msgid "Import complete."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:186
+#: includes/class-encadena-crm-inicio.php:145
+msgid "You do not have permission to view the CRM."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:194
+msgid "What is happening right now: contacts, pipeline and what needs doing."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:205
+msgid "Open opportunities"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:206
+msgid "in play"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:210
+msgid "Won this month"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:214
+msgid "Win rate"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:215
+msgid "closed"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:224
+msgid "What needs doing"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:225
+msgid "See all"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:228
+msgid "Nothing pending. Good sign."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:240
+#: includes/class-encadena-crm-tareas.php:109
+#: includes/class-encadena-crm-tareas.php:140
+msgid "No contact"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:251
+#: includes/class-encadena-crm-csv.php:61
+#: includes/class-encadena-crm-inicio.php:136
+#: includes/class-encadena-crm-tareas.php:122
+#: includes/class-encadena-crm-tareas.php:131
+msgid "Done"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:262
+msgid "Latest activity"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:265
+msgid "No activity yet."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:290
+msgid "You do not have permission to change the settings."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:298
+msgid "Pipeline stages and which modules are on."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:307
+msgid "Pipeline stages"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:308
+msgid "Order drives the board. Probability is used to calculate the weighted value."
+msgstr ""
+
+#. translators: %s: name of the required column, wrapped in <strong>.
+#: includes/class-encadena-crm-admin.php:313
+#: includes/class-encadena-crm-contactos.php:81
+#: includes/class-encadena-crm-csv.php:36
+#: includes/class-encadena-crm-inicio.php:195
+#: includes/class-encadena-crm-papelera.php:253
+msgid "Name"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:314
+msgid "Order"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:315
+msgid "Prob. %"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:316
+msgid "Color"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:317
+#: includes/class-encadena-crm-papelera.php:253
+msgid "Type"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:332
+#: includes/class-encadena-crm-contactos.php:117
+msgid "Open"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:333
+msgid "Won"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:334
+msgid "Lost"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:342
+msgid "Save stages"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:352
+msgid "Modules"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:353
+msgid "A module that is off does not load a single line of code: it uses no memory and cannot fail."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:367
+msgid "On"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:367
+msgid "Off"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:369
+msgid "In progress"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:377
+msgid "Save modules"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:383
+msgid "Where the data lives"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:384
+msgid "Everything lives in your WordPress database, in its own tables with the prefix"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:384
+msgid "Nothing leaves this server."
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:385
+msgid "Plugin version"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:385
+msgid "schema"
+msgstr ""
+
+#: includes/class-encadena-crm-admin.php:454
+msgid "CRM modules updated."
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:28
+msgid "You do not have permission to view contacts."
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:57
+msgid "People and companies. Each card keeps everything that has happened."
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:64
+msgid "Search by name, email or phone"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:65
+msgid "Search"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:67
+#: includes/class-encadena-crm-inicio.php:191
+msgid "Import CSV"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:68
+msgid "Export CSV"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:69
+#: includes/class-encadena-crm-contactos.php:175
+msgid "New contact"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:75
+msgid "Nobody matches that search."
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:75
+msgid "No contacts yet. Start with the first one."
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:82
+#: includes/class-encadena-crm-contactos.php:216
+#: includes/class-encadena-crm-csv.php:40
+#: includes/class-encadena-crm-csv.php:49
+#: includes/class-encadena-crm-presupuestos.php:790
+msgid "Company"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:83
+#: includes/class-encadena-crm-csv.php:48
+#: includes/class-encadena-crm-csv.php:58
+#: includes/class-encadena-crm-embudo.php:377
+#: includes/class-encadena-crm-inicio.php:85
+#: includes/class-encadena-crm-papelera.php:258
+#: includes/class-encadena-crm-presupuestos.php:782
+#: includes/class-encadena-crm-tareas.php:73
+msgid "Contact"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:84
+#: includes/class-encadena-crm-contactos.php:224
+#: includes/class-encadena-crm-csv.php:42
+msgid "Source"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:85
+msgid "Last activity"
+msgstr ""
+
+#. translators: %s: contact name.
+#: includes/class-encadena-crm-contactos.php:94
+#: includes/class-encadena-crm-contactos.php:184
+#, php-format
+msgid "Delete %s? Their tasks will be deleted and their opportunities will be left without a person."
+msgstr ""
+
+#. translators: %s: opportunity title.
+#: includes/class-encadena-crm-contactos.php:120
+#: includes/class-encadena-crm-embudo.php:408
+#: includes/class-encadena-crm-presupuestos.php:876
+msgid "Delete"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:164
+msgid "That contact does not exist."
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:176
+msgid "Card and history."
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:176
+msgid "Only the name is required; the rest can be filled in later."
+msgstr ""
+
+#. translators: %s: contact name.
+#: includes/class-encadena-crm-contactos.php:184
+msgid "Delete contact"
+msgstr ""
+
+#. translators: %s: contact name.
+#: includes/class-encadena-crm-contactos.php:185
+msgid "This cannot be undone."
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:196
+#: includes/class-encadena-crm-csv.php:60
+#: includes/class-encadena-crm-presupuestos.php:811
+#: includes/class-encadena-crm-tareas.php:82
+msgid "Details"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:200
+msgid "Name *"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:204
+msgid "Surname"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:208
+#: includes/class-encadena-crm-csv.php:38
+msgid "Email"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:212
+#: includes/class-encadena-crm-csv.php:39
+msgid "Phone"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:217
+msgid "If it does not exist, it is created"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:220
+#: includes/class-encadena-crm-csv.php:41
+msgid "Job title"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:225
+msgid "web, referral, phone call…"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:229
+#: includes/class-encadena-crm-csv.php:43
+#: includes/class-encadena-crm-csv.php:53
+#: includes/class-encadena-crm-embudo.php:400
+#: includes/class-encadena-crm-pdf.php:396
+#: includes/class-encadena-crm-presupuestos.php:545
+msgid "Notes"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:233
+#: includes/class-encadena-crm-embudo.php:404
+#: includes/class-encadena-crm-presupuestos.php:845
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:233
+msgid "Create contact"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:234
+msgid "Back"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:242
+#: includes/class-encadena-crm-csv.php:291
+msgid "Opportunities"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:244
+msgid "None yet. They are opened from the pipeline."
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:258
+msgid "History"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:260
+msgid "No activity recorded."
+msgstr ""
+
+#. translators: %s: contact name.
+#: includes/class-encadena-crm-contactos.php:320
+#, php-format
+msgid "Card updated: %s"
+msgstr ""
+
+#. translators: %s: contact name.
+#: includes/class-encadena-crm-contactos.php:329
+#, php-format
+msgid "Contact created: %s"
+msgstr ""
+
+#: includes/class-encadena-crm-contactos.php:405
+msgid "— No contact —"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:37
+msgid "Last name"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:44
+msgid "Created on"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:47
+msgid "Title"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:50
+#: includes/class-encadena-crm-embudo.php:252
+#: includes/class-encadena-crm-embudo.php:381
+msgid "Stage"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:51
+#: includes/class-encadena-crm-embudo.php:253
+#: includes/class-encadena-crm-presupuestos.php:525
+#: includes/class-encadena-crm-presupuestos.php:811
+msgid "Amount"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:52
+#: includes/class-encadena-crm-embudo.php:395
+msgid "Expected close"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:56
+#: includes/class-encadena-crm-presupuestos.php:696
+msgid "Subject"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:57
+msgid "Due"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:59
+#: includes/class-encadena-crm-embudo.php:250
+#: includes/class-encadena-crm-papelera.php:258
+#: includes/class-encadena-crm-presupuestos.php:774
+msgid "Opportunity"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:120
+msgid "You do not have permission to export."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:174
+msgid "You do not have permission to import."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:192
+msgid "Only <strong>Name</strong> is required. The rest can be left empty."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:193
+msgid "Contacts whose email already exists are skipped, never overwritten."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:194
+msgid "If there is a <strong>Company</strong> column and it does not exist, it is created."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:197
+msgid "<strong>Title</strong> is required; the rest helps but is not needed."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:198
+msgid "<strong>Contact</strong> and <strong>Company</strong> are linked to what you already have (by email or full name). No records are created here: import the contacts first."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:199
+msgid "<strong>Stage</strong> is looked up by name; if it does not match, it goes into the first open stage."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:200
+msgid "<strong>Amount</strong> accepts 1,234.56 and 1.234,56. <strong>Close</strong> accepts 2026-11-20 or 20/11/2026."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:203
+msgid "<strong>Subject</strong> is required."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:204
+msgid "<strong>Due</strong> accepts 2026-11-20, 20/11/2026 and also with a time (20/11/2026 09:30). Without a time it is set to 09:00."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:205
+msgid "<strong>Contact</strong> and <strong>Opportunity</strong> are linked to what already exists, by email, full name or exact title."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:206
+msgid "<strong>Done</strong> accepts yes/no, true/false, 1/0."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:211
+#: includes/class-encadena-crm-csv.php:272
+msgid "Import"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:211
+msgid "Upload a CSV and the CRM adds whatever is missing, without overwriting what you already have."
+msgstr ""
+
+#. translators: %s: what was imported (contacts, opportunities or tasks).
+#: includes/class-encadena-crm-csv.php:217
+#, php-format
+msgid "Result for %s"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:219
+msgid "new"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:220
+msgid "already existed"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:221
+msgid "with problems"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:222
+msgid "with warnings"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:226
+msgid "See the rows with problems"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:248
+msgid "The file"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:250
+msgid "The first row must carry the column names. These are accepted:"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:251
+msgid "and also their equivalents in Spanish"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:255
+msgid "Separated by semicolon, comma or tab, and it does not matter if it comes from Excel on Windows: accents are converted automatically."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:267
+msgid "CSV file"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:273
+msgid "Back to contacts"
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:274
+msgid "Download a template with what you already have"
+msgstr ""
+
+#. translators: %d: row number.
+#: includes/class-encadena-crm-csv.php:367
+#, php-format
+msgid "Row %d: no name."
+msgstr ""
+
+#. translators: 1: row number, 2: name of the record.
+#: includes/class-encadena-crm-csv.php:401
+#: includes/class-encadena-crm-csv.php:483
+#: includes/class-encadena-crm-csv.php:532
+#, php-format
+msgid "Row %1$d (%2$s): could not be saved."
+msgstr ""
+
+#. translators: %d: row number.
+#: includes/class-encadena-crm-csv.php:422
+#, php-format
+msgid "Row %d: no title."
+msgstr ""
+
+#. translators: 1: row number, 2: contact name.
+#: includes/class-encadena-crm-csv.php:433
+#, php-format
+msgid "Row %1$d: cannot find \"%2$s\"; the opportunity comes in without a contact."
+msgstr ""
+
+#. translators: 1: row number, 2: stage name.
+#: includes/class-encadena-crm-csv.php:445
+#, php-format
+msgid "Row %1$d: stage \"%2$s\" does not exist; it goes into the first open one."
+msgstr ""
+
+#. translators: 1: row number, 2: opportunity title.
+#: includes/class-encadena-crm-csv.php:451
+#, php-format
+msgid "Row %1$d (%2$s): there is no stage in the pipeline."
+msgstr ""
+
+#. translators: 1: row number, 2: amount as written.
+#: includes/class-encadena-crm-csv.php:460
+#, php-format
+msgid "Row %1$d: I cannot read the amount \"%2$s\"; it comes in as 0."
+msgstr ""
+
+#. translators: 1: row number, 2: date as written.
+#: includes/class-encadena-crm-csv.php:464
+#, php-format
+msgid "Row %1$d: I cannot read the date \"%2$s\"; it comes in without a date."
+msgstr ""
+
+#. translators: %d: row number.
+#: includes/class-encadena-crm-csv.php:502
+#, php-format
+msgid "Row %d: no subject."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:548
+msgid "The file is empty."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:571
+msgid "The first row could not be read."
+msgstr ""
+
+#: includes/class-encadena-crm-csv.php:587
+msgid "I do not recognise any column in the first row."
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:28
+msgid "You do not have permission to view the pipeline."
+msgstr ""
+
+#. translators: 1: número de oportunidades, 2: importe, 3: importe ponderado.
+#: includes/class-encadena-crm-embudo.php:55
+#, php-format
+msgid "%1$s open opportunity · %2$s in play · %3$s weighted"
+msgid_plural "%1$s open opportunities · %2$s in play · %3$s weighted"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-encadena-crm-embudo.php:69
+msgid "Board"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:70
+msgid "List"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:74
+msgid "Search opportunity"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:76
+msgid "Search by client or subject…"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:81
+msgid "Only mine"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:84
+#: includes/class-encadena-crm-embudo.php:361
+msgid "New opportunity"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:109
+msgid "Open pipeline"
+msgstr ""
+
+#. translators: %s: number of opportunities.
+#: includes/class-encadena-crm-embudo.php:111
+#, php-format
+msgid "%s opportunity"
+msgid_plural "%s opportunities"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-encadena-crm-embudo.php:114
+msgid "Weighted"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:116
+msgid "by each stage probability"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:119
+msgid "Average deal"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:121
+msgid "across open deals"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:124
+msgid "Stalled +7 days"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:126
+msgid "not moving: review them"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:126
+msgid "all moving"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:177
+#: includes/class-encadena-crm-presupuestos.php:711
+msgid "Edit"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:177
+#: includes/class-encadena-crm-embudo.php:361
+msgid "Edit opportunity"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:200
+msgid "No opportunities"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:200
+msgid "Nothing this month"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:203
+msgid "Add"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:210
+msgid "On the board:"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:210
+msgid "cards"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:212
+msgid "Date in orange: closes this week; in red: already past."
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:213
+msgid "Drag a card to change its stage."
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:251
+#: includes/class-encadena-crm-presupuestos.php:696
+msgid "Client"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:254
+msgid "Close date"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:255
+msgid "Owner"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:256
+msgid "Days"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:277
+msgid "No open opportunities yet."
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:352
+#: includes/class-encadena-crm-embudo.php:511
+msgid "That opportunity does not exist."
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:361
+msgid "An opportunity is money that may come in: enter the amount and the date you think it will close."
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:373
+msgid "Title *"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:374
+msgid "Bathroom refurbishment, restaurant website…"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:391
+msgid "Amount (€)"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:404
+msgid "Create opportunity"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:405
+msgid "Back to the pipeline"
+msgstr ""
+
+#. translators: %s: opportunity title.
+#: includes/class-encadena-crm-embudo.php:408
+#, php-format
+msgid "Delete \"%s\"? This cannot be undone."
+msgstr ""
+
+#. translators: %s: opportunity title.
+#: includes/class-encadena-crm-embudo.php:480
+#, php-format
+msgid "Opportunity updated: %s"
+msgstr ""
+
+#. translators: %s: opportunity title.
+#: includes/class-encadena-crm-embudo.php:493
+#, php-format
+msgid "Opportunity created: %s"
+msgstr ""
+
+#: includes/class-encadena-crm-embudo.php:516
+msgid "That stage does not exist."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:52
+msgid "Trades and refurbishment"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:53
+msgid "Plumbing, electrical, painting, small building work."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:55
+msgid "Enquiry received"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:56
+msgid "Site visit done"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:57
+msgid "Quote sent"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:58
+#: includes/class-encadena-crm-inicio.php:68
+#: includes/class-encadena-crm-presupuestos.php:36
+msgid "Accepted"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:62
+msgid "Accountancy and advisory"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:63
+msgid "Bookkeeping, payroll, taxes and paperwork."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:65
+msgid "Enquiry"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:66
+msgid "Documents requested"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:67
+#: includes/class-encadena-crm-inicio.php:87
+msgid "Proposal sent"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:72
+msgid "Online shop"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:73
+msgid "For anyone selling by web, phone or WhatsApp."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:75
+msgid "Interested"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:76
+msgid "Trial or cart"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:77
+msgid "Follow-up"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:78
+msgid "Purchase"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:82
+msgid "Freelancers and studios"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:83
+msgid "Design, development, marketing and consulting."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:86
+msgid "Brief"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:88
+msgid "Negotiation"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:89
+msgid "Deal closed"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:137
+#: includes/class-encadena-crm-tareas.php:93
+msgid "Pending"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:157
+msgid "Three things and the CRM works from today. There is no rush: come back whenever you like."
+msgstr ""
+
+#. translators: %d: number of the setup step, 1 to 3.
+#: includes/class-encadena-crm-inicio.php:163
+#, php-format
+msgid "Step %d of 3"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:168
+msgid "Everything is ready. From here on the CRM is normal work: contacts, pipeline and quotes."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:170
+msgid "You do not have to do them in order or on the same day. The counter fills itself as you work."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:174
+msgid "Hide this guide from the overview"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:180
+msgid "1 · Add your contacts"
+msgstr ""
+
+#. translators: %s: number of contacts, wrapped in <strong>.
+#: includes/class-encadena-crm-inicio.php:185
+#, php-format
+msgid "You already have %s contacts in. If you are missing people, you can import another batch safely: duplicate emails are skipped, never overwritten."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:187
+msgid "The fastest way is to upload your Excel file or address book as CSV. You can also start with three cards by hand and try it out."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:192
+msgid "Download template"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:193
+msgid "Add one by hand"
+msgstr ""
+
+#. translators: %s: name of the required column, wrapped in <strong>.
+#: includes/class-encadena-crm-inicio.php:195
+#, php-format
+msgid "Only the %s column is required. It does not matter if it comes from Excel on Windows: accents are converted automatically."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:200
+msgid "2 · Choose your stages"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:204
+msgid "Right now the pipeline looks like this:"
+msgstr ""
+
+#. translators: %s: emphasised sentence explaining nothing is deleted.
+#: includes/class-encadena-crm-inicio.php:207
+#, php-format
+msgid "If that is not how you sell, pick a trade and the open stages are renamed. %s: only the names, the order and the probability change."
+msgstr ""
+
+#. translators: %s: emphasised sentence explaining nothing is deleted.
+#: includes/class-encadena-crm-inicio.php:207
+msgid "Nothing is deleted and opportunities are not touched"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:214
+msgid "Business type"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:223
+msgid "Apply template"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:224
+msgid "Edit the stages by hand"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:231
+msgid "3 · Issue your first quote"
+msgstr ""
+
+#. translators: %s: number of quotes, wrapped in <strong>.
+#: includes/class-encadena-crm-inicio.php:236
+#, php-format
+msgid "You have %s quotes so far. This is the step that really hooks: the client accepts from their phone and the date, the IP and the browser are recorded."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:238
+msgid "This is the step that really hooks: the client opens the link, accepts from their phone and the date, the IP and the browser are recorded. Try one of your own, with no client watching."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:242
+msgid "Create another quote"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:242
+msgid "Create the first one"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:243
+msgid "See existing quotes"
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:245
+msgid "It can be sent with no account and nothing for the client to install: the link expires on its own and can be regenerated."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:259
+msgid "You do not have permission to change the stages."
+msgstr ""
+
+#. translators: %s: name of the pipeline template.
+#: includes/class-encadena-crm-inicio.php:335
+#, php-format
+msgid "Pipeline adjusted with the \"%s\" template."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:348
+#: includes/class-encadena-crm-papelera.php:213
+#: includes/class-encadena-crm-papelera.php:238
+#: includes/class-encadena-crm-presupuestos.php:229
+#: includes/class-encadena-crm-presupuestos.php:340
+#: includes/class-encadena-crm-presupuestos.php:605
+#: includes/class-encadena-crm-presupuestos.php:644
+msgid "You do not have permission."
+msgstr ""
+
+#: includes/class-encadena-crm-inicio.php:373
+msgid "Getting started:"
+msgstr ""
+
+#. translators: %d: number of setup steps left.
+#: includes/class-encadena-crm-inicio.php:373
+#, php-format
+msgid "%1$d of 3 left."
+msgstr ""
+
+#. translators: %d: number of setup steps left.
+#: includes/class-encadena-crm-inicio.php:373
+msgid "Finish setting up the CRM"
+msgstr ""
+
+#: includes/class-encadena-crm-modulos.php:26
+msgid "People and companies, with their record and their history."
+msgstr ""
+
+#: includes/class-encadena-crm-modulos.php:33
+msgid "Opportunities by stage, with amount and expected date."
+msgstr ""
+
+#: includes/class-encadena-crm-modulos.php:40
+msgid "What needs doing, with a date and a warning when it is overdue."
+msgstr ""
+
+#: includes/class-encadena-crm-modulos.php:47
+msgid "Templates, PDF and client acceptance by link."
+msgstr ""
+
+#: includes/class-encadena-crm-papelera.php:90
+msgid "That item is no longer in the trash."
+msgstr ""
+
+#: includes/class-encadena-crm-papelera.php:96
+msgid "The backup of that item is damaged."
+msgstr ""
+
+#. translators: %s: database error message.
+#: includes/class-encadena-crm-papelera.php:133
+#, php-format
+msgid "Could not restore it: %s"
+msgstr ""
+
+#. translators: %s: item title.
+#: includes/class-encadena-crm-papelera.php:180
+#, php-format
+msgid "Restored from the trash: %s"
+msgstr ""
+
+#. translators: 1: original id, 2: new id.
+#: includes/class-encadena-crm-papelera.php:184
+#, php-format
+msgid "Restored. Id %1$d was taken: it came in as %2$d."
+msgstr ""
+
+#: includes/class-encadena-crm-papelera.php:185
+msgid "Restored."
+msgstr ""
+
+#. translators: %d: number of days items are kept.
+#: includes/class-encadena-crm-papelera.php:242
+#, php-format
+msgid "Deleted items stay here for %d days and can be restored."
+msgstr ""
+
+#: includes/class-encadena-crm-papelera.php:248
+msgid "The trash is empty."
+msgstr ""
+
+#. translators: %d: number of days items are kept.
+#: includes/class-encadena-crm-papelera.php:249
+#, php-format
+msgid "When you delete a contact or an opportunity you can recover it from here for %d days."
+msgstr ""
+
+#: includes/class-encadena-crm-papelera.php:253
+msgid "Deleted"
+msgstr ""
+
+#: includes/class-encadena-crm-papelera.php:253
+msgid "By"
+msgstr ""
+
+#: includes/class-encadena-crm-papelera.php:258
+#: includes/class-encadena-crm-pdf.php:305
+#: includes/class-encadena-crm-presupuestos.php:510
+msgid "Quote"
+msgstr ""
+
+#. translators: %d: days left before it is purged.
+#: includes/class-encadena-crm-papelera.php:265
+#, php-format
+msgid "%d days left"
+msgstr ""
+
+#: includes/class-encadena-crm-papelera.php:268
+msgid "Restore"
+msgstr ""
+
+#: includes/class-encadena-crm-papelera.php:269
+msgid "Delete forever? This cannot be undone."
+msgstr ""
+
+#: includes/class-encadena-crm-papelera.php:269
+msgid "Delete forever"
+msgstr ""
+
+#: includes/class-encadena-crm-pdf.php:312
+msgid "FOR"
+msgstr ""
+
+#: includes/class-encadena-crm-pdf.php:314
+#: includes/class-encadena-crm-presupuestos.php:207
+msgid "Client not assigned"
+msgstr ""
+
+#: includes/class-encadena-crm-pdf.php:325
+msgid "SUBJECT"
+msgstr ""
+
+#. translators: %d: number of days the quote is valid.
+#: includes/class-encadena-crm-pdf.php:332
+#, php-format
+msgid "Valid for %d days"
+msgstr ""
+
+#: includes/class-encadena-crm-pdf.php:337
+msgid "ITEM"
+msgstr ""
+
+#: includes/class-encadena-crm-pdf.php:338
+msgid "QTY"
+msgstr ""
+
+#: includes/class-encadena-crm-pdf.php:339
+msgid "PRICE"
+msgstr ""
+
+#: includes/class-encadena-crm-pdf.php:340
+#: includes/class-encadena-crm-pdf.php:384
+#: includes/class-encadena-crm-presupuestos.php:525
+#: includes/class-encadena-crm-presupuestos.php:539
+#: includes/class-encadena-crm-presupuestos.php:839
+msgid "VAT"
+msgstr ""
+
+#: includes/class-encadena-crm-pdf.php:341
+msgid "AMOUNT"
+msgstr ""
+
+#: includes/class-encadena-crm-pdf.php:380
+#: includes/class-encadena-crm-presupuestos.php:537
+#: includes/class-encadena-crm-presupuestos.php:838
+msgid "Tax base"
+msgstr ""
+
+#: includes/class-encadena-crm-pdf.php:390
+msgid "TOTAL"
+msgstr ""
+
+#: includes/class-encadena-crm-pdf.php:405
+#: includes/class-encadena-crm-presupuestos.php:548
+#: includes/class-encadena-crm-presupuestos.php:833
+msgid "Terms"
+msgstr ""
+
+#. translators: 1: date, 2: IP address.
+#: includes/class-encadena-crm-pdf.php:420
+#, php-format
+msgid "Accepted by the client on %1$s from %2$s."
+msgstr ""
+
+#. translators: 1: date, 2: IP address.
+#: includes/class-encadena-crm-pdf.php:420
+msgid "IP not recorded"
+msgstr ""
+
+#. translators: %s: site URL.
+#: includes/class-encadena-crm-pdf.php:426
+#, php-format
+msgid "Quote issued with Encadena CRM · %s"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:34
+msgid "Draft"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:35
+msgid "Sent"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:37
+msgid "Declined"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:38
+msgid "Expired"
+msgstr ""
+
+#. translators: %s: quote title.
+#: includes/class-encadena-crm-presupuestos.php:269
+#, php-format
+msgid "Quote updated: %s"
+msgstr ""
+
+#. translators: %s: quote title.
+#: includes/class-encadena-crm-presupuestos.php:281
+#, php-format
+msgid "Quote created: %s"
+msgstr ""
+
+#. translators: %s: quote number.
+#: includes/class-encadena-crm-presupuestos.php:371
+#, php-format
+msgid "Quote sent to the client: %s"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:375
+msgid "recorded by hand by the team"
+msgstr ""
+
+#. translators: %s: quote number.
+#: includes/class-encadena-crm-presupuestos.php:380
+#, php-format
+msgid "Quote declined: %s"
+msgstr ""
+
+#. translators: %s: quote number.
+#: includes/class-encadena-crm-presupuestos.php:390
+#, php-format
+msgid "Quote deleted: %s"
+msgstr ""
+
+#. translators: 1: how it was accepted, 2: quote number, 3: amount.
+#: includes/class-encadena-crm-presupuestos.php:430
+#, php-format
+msgid "Quote accepted %1$s: %2$s · %3$s"
+msgstr ""
+
+#. translators: %s: quote number.
+#: includes/class-encadena-crm-presupuestos.php:448
+#, php-format
+msgid "Won through acceptance of quote %s"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:467
+msgid "Quote not found"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:467
+msgid "This link does not match any quote. It may have been copied incompletely."
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:483
+msgid "We could not confirm that the form came from this page. Reload the link and try again."
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:488
+msgid "from the public link"
+msgstr ""
+
+#. translators: %s: quote number.
+#: includes/class-encadena-crm-presupuestos.php:494
+#, php-format
+msgid "The client declined quote %s"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:508
+msgid "Action not completed."
+msgstr ""
+
+#. translators: %d: number of days the quote is valid.
+#: includes/class-encadena-crm-presupuestos.php:510
+#, php-format
+msgid "valid %d days"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:516
+msgid "Quote accepted."
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:516
+msgid "Thank you: it is recorded with the date"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:518
+msgid "We will be in touch to get started."
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:520
+msgid "Quote declined."
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:520
+msgid "If you like, write to us and we will look at it again."
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:522
+msgid "This quote has expired."
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:522
+msgid "Ask us for a new one and we will update it."
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:525
+#: includes/class-encadena-crm-presupuestos.php:811
+msgid "Item"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:525
+#: includes/class-encadena-crm-presupuestos.php:811
+msgid "Qty"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:525
+#: includes/class-encadena-crm-presupuestos.php:811
+msgid "Price"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:541
+#: includes/class-encadena-crm-presupuestos.php:696
+#: includes/class-encadena-crm-presupuestos.php:840
+msgid "Total"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:554
+msgid "Accept quote"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:555
+msgid "Not for me"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:557
+msgid "On acceptance, the date, the IP and the browser you use are stored as proof of the agreement."
+msgstr ""
+
+#. translators: %s: quote number.
+#: includes/class-encadena-crm-presupuestos.php:560
+#: includes/class-encadena-crm-presupuestos.php:761
+#, php-format
+msgid "Quote %s"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:612
+#: includes/class-encadena-crm-presupuestos.php:735
+msgid "That quote does not exist."
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:669
+msgid "What you send to the client, with its PDF and its acceptance link."
+msgstr ""
+
+#. translators: %s: quote number.
+#: includes/class-encadena-crm-presupuestos.php:674
+#: includes/class-encadena-crm-presupuestos.php:761
+msgid "New quote"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:677
+msgid "All"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:691
+msgid "No quotes yet."
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:692
+msgid "Create one, add lines and send the link to the client: they accept it with no account and nothing to install."
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:696
+msgid "Number"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:696
+#: includes/class-encadena-crm-presupuestos.php:798
+msgid "Date"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:696
+msgid "Status"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:714
+msgid "Link"
+msgstr ""
+
+#. translators: %s: quote number.
+#: includes/class-encadena-crm-presupuestos.php:761
+msgid "Add lines, save and send the link to the client."
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:771
+msgid "Quote subject"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:772
+msgid "Terrace refurbishment, annual maintenance…"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:776
+msgid "— no opportunity —"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:784
+msgid "— no contact —"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:792
+msgid "— no company —"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:801
+msgid "Validity (days)"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:804
+msgid "Default VAT (%)"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:809
+msgid "Lines"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:811
+msgid "VAT %"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:815
+msgid "Work or material"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:816
+msgid "Optional"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:821
+msgid "Remove line"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:826
+msgid "+ Add line"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:830
+msgid "Notes (they go in the PDF)"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:834
+msgid "Payment terms, deadlines, what is not included…"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:845
+msgid "Create quote"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:847
+msgid "Back to the list"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:854
+msgid "Sending and reply"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:855
+msgid "Status:"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:857
+msgid "sent on"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:860
+msgid "accepted on"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:860
+msgid "from"
+msgstr ""
+
+#. translators: %s: expiry date.
+#: includes/class-encadena-crm-presupuestos.php:865
+#, php-format
+msgid "Client link (expires on %s):"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:870
+msgid "Create link and mark as sent"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:870
+msgid "Regenerate link"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:871
+msgid "Download PDF"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:873
+msgid "Mark as accepted by hand"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:875
+msgid "Mark as declined"
+msgstr ""
+
+#: includes/class-encadena-crm-presupuestos.php:876
+msgid "Delete this quote? This cannot be undone."
+msgstr ""
+
+#: includes/class-encadena-crm-rest.php:64
+#: includes/class-encadena-crm-rest.php:77
+msgid "The Pipeline module is turned off."
+msgstr ""
+
+#: includes/class-encadena-crm-tareas.php:28
+msgid "You do not have permission to view tasks."
+msgstr ""
+
+#: includes/class-encadena-crm-tareas.php:58
+msgid "What needs doing, with a date. Overdue items are marked in red."
+msgstr ""
+
+#: includes/class-encadena-crm-tareas.php:66
+msgid "New task"
+msgstr ""
+
+#: includes/class-encadena-crm-tareas.php:69
+msgid "What needs doing *"
+msgstr ""
+
+#: includes/class-encadena-crm-tareas.php:70
+msgid "Call to close the quote"
+msgstr ""
+
+#: includes/class-encadena-crm-tareas.php:77
+msgid "When"
+msgstr ""
+
+#: includes/class-encadena-crm-tareas.php:86
+msgid "Add task"
+msgstr ""
+
+#: includes/class-encadena-crm-tareas.php:97
+msgid "Nothing pending."
+msgstr ""
+
+#: includes/class-encadena-crm-tareas.php:113
+msgid "overdue"
+msgstr ""
+
+#: includes/class-encadena-crm-tareas.php:133
+msgid "No closed tasks yet."
+msgstr ""
+
+#. translators: %s: task subject.
+#: includes/class-encadena-crm-tareas.php:192
+#, php-format
+msgid "Task added: %s"
+msgstr ""
